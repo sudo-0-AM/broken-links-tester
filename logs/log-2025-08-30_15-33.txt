@@ -1,0 +1,18 @@
+[15:33:25] | *---------------------------------LINKS---------------------------------*
+[15:33:25] | Total Links found: 721
+[15:33:25] | Started the search >have patience please<
+[15:33:54] | ERROR:HTTPSConnectionPool(host='pathfinder.w3schools.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000208A9928760>: Failed to resolve 'pathfinder.w3schools.com' ([Errno 11001] getaddrinfo failed)")) | https://pathfinder.w3schools.com
+[15:34:07] | ERROR:HTTPSConnectionPool(host='www.youtube.com', port=443): Max retries exceeded with url: /@w3schools (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000208A9928C70>: Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)")) | https://www.youtube.com/@w3schools
+[15:34:11] | Blocked by Website  (999) | https://www.linkedin.com/company/w3schools.com/
+[15:34:20] | ERROR:HTTPSConnectionPool(host='www.facebook.com', port=443): Read timed out. (read timeout=5) | https://www.facebook.com/w3schoolscom/
+[15:34:49] | BROKEN (404) | https://campus.w3schools.com/collections/course-best-sellers/products/social-media-marketing-course
+[15:35:00] | BROKEN (404) | https://campus.w3schools.com/collections/certifications/products/web-application-development-certificates
+[15:35:02] | BROKEN (404) | https://campus.w3schools.com/collections/course-best-sellers/products/web-application-development-course
+[15:35:04] | BROKEN (404) | https://campus.w3schools.com/collections/certifications/products/web-design-certification
+[15:35:50] | Total Suspected Links: 4
+
+[15:35:50] | *---------------------------------IMAGES---------------------------------*
+[15:35:50] | Total Images Found: 21
+[15:35:50] | Started the search >have patience please<
+[15:35:59] | Total Suspected Images: 0
+
