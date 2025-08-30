@@ -35,7 +35,7 @@ It logs the results (working, redirected, broken, restricted, blocked, or errors
 ### 1. Clone this repository
 ```bash
 git clone https://github.com/your-username/broken-link-checker.git
-cd broken-link-checker
+cd broken-links-tester
 ``` 
 ### 2. Install Dependencies
 ```bash
@@ -69,4 +69,5 @@ python main.py
 - Add CLI arguments (e.g., --url, --output).
 
 ## 🤝 Contributing
+
 Feel free to fork this repo, open issues, and submit pull requests to improve the script.
